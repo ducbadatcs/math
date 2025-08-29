@@ -1,0 +1,39 @@
+.callout[data-callout="custom-question-type"] {
+	--callout-color: 0, 0, 0;
+	--callout-icon: lucide-alert-circle;
+}
+
+.callout[data-callout="definition"] {
+	--callout-color: 121, 182, 242;
+	--callout-icon: lucide-book-open;
+}
+
+.callout[data-callout="warning"] {
+	--callout-color: 255, 196, 79;
+	--callout-icon: lucide-alert-triangle;
+}
+
+.callout[data-callout="proof"] {
+	--callout-color: 130, 204, 155;
+	--callout-icon: lucide-check-circle;
+}
+
+.callout[data-callout="commentary"] {
+	--callout-color: 190, 150, 230;
+	--callout-icon: lucide-message-circle;
+}
+
+.callout[data-callout="exercise"] {
+	--callout-color: 80, 170, 195;
+	--callout-icon: lucide-dumbbell;
+}
+
+.callout[data-callout="calculation"] {
+	--callout-color: 255, 235, 120;
+	--callout-icon: lucide-calculator;
+}
+
+.callout[data-callout="solution"] {
+	--callout-color: 76, 175, 80;
+	--callout-icon: lucide-lightbulb;
+}

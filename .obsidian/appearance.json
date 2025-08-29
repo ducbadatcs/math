@@ -1,0 +1,10 @@
+{
+  "cssTheme": "",
+  "interfaceFontFamily": "Fira Code",
+  "textFontFamily": "Fira Code",
+  "monospaceFontFamily": "Fira Code",
+  "enabledCssSnippets": [
+    "styles"
+  ],
+  "baseFontSize": 18
+}

@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "710ab79d30acb998",
+    "type": "split",
+    "children": [
+      {
+        "id": "3afe202788d5e905",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4793574fed168521",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tao Analysis I.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tao Analysis I"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7f33c108645c2402",
+    "type": "split",
+    "children": [
+      {
+        "id": "028ec38b510471c6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53771a17663ab9bd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "51cd36d7a478f611",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "47e7bcb03aa2b725",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 231.5
+  },
+  "right": {
+    "id": "7f200c5a260b14e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "9cdef365be29704f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "57b7675f46c27089",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Calculus/Functions.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Functions"
+            }
+          },
+          {
+            "id": "ec4cfa62056e5d4c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Calculus/Functions.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Functions"
+            }
+          },
+          {
+            "id": "9d7f160199cc9678",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3fa566e7abe68165",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Tao Analysis I.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Tao Analysis I"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 275.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "4793574fed168521",
+  "lastOpenFiles": [
+    "README.md",
+    "math/Measure, Integral and Probability - Marek Capiński , Peter Ekkehard Kopp.pdf",
+    "math/Algebra for Applications - Arkadii Slinko.pdf",
+    "math/Mathematica A Problem-Centered Approach - Roozbeh Hazrat.pdf",
+    "math/A First Course in Differential Equations - J. David Logan.pdf",
+    "math/Calculus and Analysis in Euclidean Space - Jerry Shurman.pdf",
+    "math/An Introduction to Mathematical Cryptography - Jeffrey Hoffstein , Jill Pipher , Joseph H. Silverman.pdf",
+    "math/Excursions in Number Theory, Algebra, and Analysis - Kenneth Ireland , Al Cuoco.pdf",
+    "math/ntroduction to Mathematical Structures and Proof - Larry J. Gerstein.pdf",
+    "math/A Readable Introduction to Real Mathematics - Daniel Rosenthal , David Rosenthal , Peter Rosenthal.pdf",
+    "math/Real Analysis via Sequences and Series - Charles H.C. Little , Kee L. Teo , Bruce van Brunt.pdf",
+    "Tao Analysis I - A (seperate, merge later).md",
+    "Calculus I.md",
+    "MIT Basic Analysis.md",
+    "Tao Analysis I.md",
+    "Pasted image 20250814111022.png",
+    "Linear Algebra - Swinburne.md",
+    "writeup.md",
+    "IPIP.md",
+    "Đức's Math Project.md",
+    "MTH10013 - Assignment 3.md",
+    "Pasted image 20250414100227.png",
+    "Untitled 1.md",
+    "().md",
+    "[Free.md",
+    "Pasted image 20250414171835.png",
+    "Pasted image 20250414171745.png",
+    "Pasted image 20250414171714.png",
+    "Pasted image 20250414171622.png",
+    "Pasted image 20250414163853.png",
+    "Pasted image 20250414163803.png",
+    "Pasted image 20250414161618.png",
+    "Pasted image 20250414155519.png",
+    "Welcome.md"
+  ]
+}
